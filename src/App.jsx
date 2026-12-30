@@ -46,7 +46,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#172B3A]">
+    <div className="min-h-screen flex flex-col bg-white text-[#183329]">
       <Navbar onOpenSearch={() => setSearchOpen(true)} />
       <main className="flex-1">
         <Hero />

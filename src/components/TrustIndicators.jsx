@@ -11,24 +11,28 @@ const ICON_MAP = {
 
 export default function TrustIndicators() {
   return (
-    <section aria-label="Pharmacy Trust Indicators" className="bg-[#F4F7FA] border-b border-[#E5EBF0]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <section
+      aria-label="Pharmacy Trust Indicators"
+      className="bg-[#F5F9F5] border-b border-[#E2EAE3]"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#E2EAE3]">
           {TRUST_INDICATORS.map((item) => {
             const Icon = ICON_MAP[item.iconName] || ShieldCheck;
             return (
               <div
                 key={item.id}
-                className="flex items-start gap-4 bg-white p-5 rounded-lg border border-[#E5EBF0]"
+                className="py-6 sm:py-8 sm:px-6 first:sm:pl-0 last:sm:pr-0 flex items-start gap-3.5"
               >
-                <div className="w-11 h-11 rounded-lg bg-[#123B63]/8 text-[#123B63] flex items-center justify-center shrink-0">
-                  <Icon className="w-5 h-5 stroke-[1.8]" aria-hidden="true" />
-                </div>
+                <Icon
+                  className="w-5 h-5 text-[#176B45] stroke-[1.75] shrink-0 mt-0.5"
+                  aria-hidden="true"
+                />
                 <div>
-                  <h2 className="text-sm font-semibold text-[#172B3A] leading-snug">
+                  <h2 className="text-[15px] font-semibold text-[#183329] leading-snug">
                     {item.title}
                   </h2>
-                  <p className="mt-1 text-xs sm:text-sm text-[#687787] leading-relaxed">
+                  <p className="mt-1 text-[13px] text-[#64756B] leading-relaxed">
                     {item.description}
                   </p>
                 </div>

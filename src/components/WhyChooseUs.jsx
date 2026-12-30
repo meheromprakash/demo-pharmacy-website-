@@ -1,47 +1,33 @@
 import React from 'react';
-import { Award, MessageSquareCheck, Stethoscope, LayoutGrid } from 'lucide-react';
 import { WHY_CHOOSE_US } from '../data/pharmacyData';
-
-const ICON_MAP = {
-  Award,
-  MessageSquareCheck,
-  Stethoscope,
-  LayoutGrid,
-};
 
 export default function WhyChooseUs() {
   return (
-    <section className="bg-[#F4F7FA] py-16 sm:py-20 border-b border-[#E5EBF0]">
+    <section className="bg-[#EAF5ED] py-16 sm:py-20 lg:py-24 border-b border-[#E2EAE3]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-12">
-          <p className="text-xs font-semibold tracking-wider uppercase text-[#21966B] mb-2">
+        <div className="max-w-2xl mb-12 sm:mb-14">
+          <p className="text-[12px] sm:text-[13px] font-semibold tracking-[0.12em] uppercase text-[#176B45] mb-2">
             Our Commitment
           </p>
-          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#172B3A]">
+          <h2 className="text-[30px] sm:text-[34px] lg:text-[38px] font-bold tracking-[-0.02em] text-[#183329] leading-[1.15]">
             Why Customers Choose Us
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {WHY_CHOOSE_US.map((benefit) => {
-            const Icon = ICON_MAP[benefit.iconName] || Award;
-            return (
-              <div
-                key={benefit.id}
-                className="bg-white p-6 rounded-xl border border-[#E5EBF0] flex flex-col items-start"
-              >
-                <div className="w-11 h-11 rounded-lg bg-[#21966B]/10 text-[#21966B] flex items-center justify-center mb-4">
-                  <Icon className="w-5 h-5 stroke-[1.8]" aria-hidden="true" />
-                </div>
-                <h3 className="text-base font-semibold text-[#172B3A] leading-snug">
-                  {benefit.title}
-                </h3>
-                <p className="mt-2 text-sm text-[#687787] leading-relaxed">
-                  {benefit.description}
-                </p>
-              </div>
-            );
-          })}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
+          {WHY_CHOOSE_US.map((benefit, index) => (
+            <div key={benefit.id} className="border-t-2 border-[#176B45] pt-5 space-y-2.5">
+              <span className="block font-['Manrope'] text-[13px] font-bold tracking-wider text-[#176B45]">
+                0{index + 1}
+              </span>
+              <h3 className="text-[19px] font-semibold text-[#183329] leading-snug">
+                {benefit.title}
+              </h3>
+              <p className="text-[14px] sm:text-[15px] text-[#64756B] leading-relaxed">
+                {benefit.description}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>
