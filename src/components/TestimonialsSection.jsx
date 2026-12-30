@@ -8,14 +8,14 @@ export default function TestimonialsSection() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
           <div className="max-w-2xl">
             <p className="text-[12px] sm:text-[13px] font-semibold tracking-[0.12em] uppercase text-[#176B45] mb-2">
-              Customer Feedback (Demo)
+              Demo Content
             </p>
             <h2 className="text-[30px] sm:text-[34px] lg:text-[38px] font-bold tracking-[-0.02em] text-[#183329] leading-[1.15]">
-              Customer Experience Highlights
+              Sample Customer Feedback
             </h2>
           </div>
           <span className="inline-flex items-center px-3 py-1 rounded-[8px] bg-white border border-[#E2EAE3] text-[12px] font-medium text-[#64756B] self-start sm:self-auto">
-            Placeholder Demo Content — Replace with Verified Feedback
+            Illustrative Demo Feedback — Not Verified Customer Reviews
           </span>
         </div>
 

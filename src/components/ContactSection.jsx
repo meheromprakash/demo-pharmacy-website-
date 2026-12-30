@@ -13,10 +13,11 @@ import {
 import { SITE_CONFIG } from '../data/pharmacyData';
 
 const ENQUIRY_TYPES = [
-  'Medicine Availability Enquiry',
-  'Prescription Support',
-  'Healthcare Products Enquiry',
-  'General Pharmacy Question',
+  'Medicine Availability',
+  'Prescription Enquiry',
+  'Healthcare Products',
+  'Order Enquiry',
+  'General Support',
 ];
 
 export default function ContactSection({ prefilledEnquiry }) {
@@ -159,8 +160,9 @@ export default function ContactSection({ prefilledEnquiry }) {
                     <div className="text-[12px] font-semibold uppercase tracking-wider text-[#64756B]">
                       Opening Hours
                     </div>
-                    <div className="text-[14px] font-medium text-[#183329] mt-0.5">
-                      {SITE_CONFIG.businessHours}
+                    <div className="text-[14px] font-medium text-[#183329] mt-0.5 space-y-0.5">
+                      <div>{SITE_CONFIG.hoursWeekday}</div>
+                      <div>{SITE_CONFIG.hoursSunday}</div>
                     </div>
                   </div>
                 </div>
@@ -194,8 +196,7 @@ export default function ContactSection({ prefilledEnquiry }) {
                   Google Maps Location Placeholder
                 </p>
                 <p className="text-[12px] text-[#64756B] mt-1 max-w-xs">
-                  Embed your pharmacy&apos;s Google Maps iframe here once {SITE_CONFIG.address} is
-                  finalised.
+                  {SITE_CONFIG.address}
                 </p>
               </div>
             </div>
@@ -210,7 +211,7 @@ export default function ContactSection({ prefilledEnquiry }) {
                     Submit an Enquiry
                   </h3>
                   <p className="text-[13px] text-[#64756B] mt-0.5">
-                    Frontend demo form — ready to connect to your email or backend API.
+                    Demo enquiry form — no live backend is connected; submissions are simulated locally.
                   </p>
                 </div>
                 <span className="text-[11px] font-medium uppercase tracking-wider text-[#176B45] bg-[#EAF5ED] px-2.5 py-1 rounded-md">
@@ -228,10 +229,10 @@ export default function ContactSection({ prefilledEnquiry }) {
                     aria-hidden="true"
                   />
                   <div className="text-[14px] text-[#183329]">
-                    <p className="font-semibold">Enquiry Received (Demo Preview)</p>
+                    <p className="font-semibold">Enquiry Submitted (Demo Preview)</p>
                     <p className="text-[#64756B] mt-0.5">
-                      Thank you for your enquiry. In production, this submission will be routed to
-                      the pharmacy team for availability confirmation.
+                      Thank you for testing the enquiry form. This is a frontend presentation demo,
+                      so no enquiry was transmitted to a live pharmacy server.
                     </p>
                   </div>
                 </div>

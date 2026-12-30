@@ -1,52 +1,57 @@
 /**
- * Central configuration and structured content for the pharmacy website.
- * Replace bracketed placeholders with actual business details before production launch.
+ * Demonstration Business Configuration & Content for GreenLeaf Pharmacy.
+ * NOTE: All business details, product listings, prices, opening hours, and
+ * testimonials below are fictional demonstration data for client presentation.
  */
 
 export const SITE_CONFIG = {
-  pharmacyName: '[PHARMACY NAME]',
+  pharmacyName: 'GreenLeaf Pharmacy',
   tagline: 'Your Health, Our Priority.',
-  phoneDisplay: '[CONTACT NUMBER]',
-  phoneHref: 'tel:+00000000000',
-  whatsappNumber: '00000000000', // Replace with international format digits without '+'
-  email: '[EMAIL ADDRESS]',
-  address: '[PHARMACY ADDRESS]',
-  businessHours: '[BUSINESS HOURS]',
+  shortDescription:
+    'Your neighbourhood healthcare partner, providing quality medicines, wellness essentials, and reliable pharmacy assistance.',
+  phoneDisplay: '+91 98765 43210',
+  phoneHref: 'tel:+919876543210',
+  whatsappNumber: '919876543210',
+  email: 'hello@greenleafpharmacy.example',
+  address: '101, Green Avenue, Vastrapur, Ahmedabad, Gujarat – 380015, India.',
+  hoursWeekday: 'Monday – Saturday: 9:00 AM – 10:00 PM',
+  hoursSunday: 'Sunday: 9:00 AM – 2:00 PM',
+  businessHours: 'Mon – Sat: 9:00 AM – 10:00 PM | Sun: 9:00 AM – 2:00 PM',
   year: '2026',
 };
 
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'About Us', href: '#about' },
-  { label: 'Medicines', href: '#categories' },
-  { label: 'Healthcare Products', href: '#categories' },
+  { label: 'Products', href: '#catalogue' },
+  { label: 'Categories', href: '#categories' },
   { label: 'Services', href: '#services' },
   { label: 'Contact Us', href: '#contact' },
 ];
 
 export const TRUST_INDICATORS = [
   {
-    id: 'quality',
-    title: 'Quality-Focused Products',
-    description: 'Carefully sourced medicines and healthcare essentials.',
-    iconName: 'ShieldCheck',
-  },
-  {
-    id: 'assistance',
-    title: 'Professional Assistance',
-    description: 'Dependable guidance for your product and enquiry needs.',
-    iconName: 'UserCheck',
-  },
-  {
-    id: 'range',
-    title: 'Wide Healthcare Range',
-    description: 'Everyday medicines, wellness, and medical supplies.',
+    id: 'essentials',
+    title: 'Everyday Healthcare Essentials',
+    description: 'Accessible medicines, wellness items, and daily care products.',
     iconName: 'PackageCheck',
   },
   {
-    id: 'customer',
-    title: 'Customer-Centric Service',
-    description: 'Clear communication and attentive support.',
+    id: 'quality',
+    title: 'Quality-Focused Selection',
+    description: 'Carefully curated products with attention to proper storage.',
+    iconName: 'ShieldCheck',
+  },
+  {
+    id: 'enquiries',
+    title: 'Convenient Enquiries',
+    description: 'Quick availability checks via phone, WhatsApp, or online form.',
+    iconName: 'UserCheck',
+  },
+  {
+    id: 'customer-first',
+    title: 'Customer-First Service',
+    description: 'Courteous, clear assistance for all your pharmacy questions.',
     iconName: 'HeartHandshake',
   },
 ];
@@ -79,99 +84,215 @@ export const CATEGORIES = [
     searchableTerms: ['prescription', 'rx', 'tablets', 'capsules', 'antibiotics', 'chronic care'],
   },
   {
-    id: 'over-the-counter',
-    title: 'Over-the-Counter Medicines',
-    description: 'Everyday symptom relief, cold and flu care, and standard non-prescription remedies.',
+    id: 'otc-healthcare',
+    title: 'OTC Healthcare',
+    description: 'Everyday non-prescription essentials for common relief, hydration, and daily care.',
     image: '/images/cat-otc.jpg',
     requiresPrescription: false,
-    searchableTerms: ['otc', 'pain relief', 'fever', 'cough', 'cold', 'allergy', 'antacid'],
+    searchableTerms: ['otc', 'paracetamol', 'cetirizine', 'pain relief', 'allergy', 'cold'],
   },
   {
     id: 'vitamins-supplements',
     title: 'Vitamins & Supplements',
-    description: 'Daily multivitamins, minerals, and general nutritional support formulations.',
+    description: 'Daily multivitamins, vitamin C, and general nutritional support formulations.',
     image: '/images/cat-vitamins.jpg',
     requiresPrescription: false,
-    searchableTerms: ['vitamins', 'vitamin d', 'vitamin c', 'calcium', 'iron', 'omega', 'supplements'],
+    searchableTerms: ['vitamins', 'vitamin c', 'multivitamin', 'supplements', 'nutrition'],
   },
   {
     id: 'personal-care',
     title: 'Personal Care',
-    description: 'Gentle skincare, oral hygiene, and daily dermatological essentials.',
+    description: 'Gentle skincare, face wash, hand hygiene, and everyday personal care essentials.',
     image: '/images/cat-personal-care.jpg',
     requiresPrescription: false,
-    searchableTerms: ['personal care', 'skincare', 'cleanser', 'moisturizer', 'oral care', 'hygiene'],
+    searchableTerms: ['personal care', 'face wash', 'hand sanitizer', 'skincare', 'hygiene'],
   },
   {
     id: 'baby-care',
     title: 'Baby Care',
-    description: 'Mild infant skincare, feeding accessories, and gentle everyday baby essentials.',
+    description: 'Mild infant skincare, baby lotion, and gentle everyday baby essentials.',
     image: '/images/cat-baby-care.jpg',
     requiresPrescription: false,
-    searchableTerms: ['baby', 'infant', 'baby lotion', 'diaper rash', 'pediatric'],
+    searchableTerms: ['baby', 'infant', 'baby lotion', 'pediatric', 'skincare'],
   },
   {
     id: 'first-aid',
-    title: 'First Aid & Medical Supplies',
-    description: 'Sterile dressings, bandages, antiseptics, and home wound-care kits.',
+    title: 'First Aid',
+    description: 'Antiseptic liquids, adhesive bandages, sterile dressings, and home wound-care kits.',
     image: '/images/cat-first-aid.jpg',
     requiresPrescription: false,
-    searchableTerms: ['first aid', 'bandage', 'gauze', 'antiseptic', 'wound care', 'tape'],
+    searchableTerms: ['first aid', 'bandage', 'antiseptic', 'gauze', 'wound care'],
   },
   {
-    id: 'healthcare-devices',
-    title: 'Healthcare Devices',
-    description: 'Home monitoring instruments including blood pressure monitors and thermometers.',
+    id: 'medical-devices',
+    title: 'Medical Devices',
+    description: 'Home monitoring instruments including blood pressure monitors and digital thermometers.',
     image: '/images/cat-devices.jpg',
     requiresPrescription: false,
-    searchableTerms: ['devices', 'blood pressure', 'thermometer', 'oximeter', 'glucometer', 'monitor'],
+    searchableTerms: ['devices', 'blood pressure', 'thermometer', 'monitor', 'oximeter'],
   },
   {
-    id: 'wellness-nutrition',
-    title: 'Wellness & Nutrition',
-    description: 'Balanced nutritional drinks, hydration support, and everyday wellness products.',
+    id: 'wellness-products',
+    title: 'Wellness Products',
+    description: 'Balanced hydration sachets, nutritional support, and everyday wellness essentials.',
     image: '/images/cat-wellness.jpg',
     requiresPrescription: false,
-    searchableTerms: ['wellness', 'nutrition', 'protein', 'hydration', 'electrolytes', 'herbal'],
+    searchableTerms: ['wellness', 'ors', 'hydration', 'nutrition', 'multivitamin'],
+  },
+];
+
+export const SAMPLE_PRODUCTS = [
+  {
+    id: 'prod-paracetamol',
+    name: 'Paracetamol 500 mg',
+    category: 'Pain Relief',
+    filterGroup: 'OTC & Relief',
+    description: 'Standard non-prescription tablet pack for everyday fever and mild pain relief.',
+    price: '₹25',
+    image: '/images/cat-otc.jpg',
+  },
+  {
+    id: 'prod-cetirizine',
+    name: 'Cetirizine 10 mg',
+    category: 'Allergy Care',
+    filterGroup: 'OTC & Relief',
+    description: 'Commonly stocked antihistamine tablet strip for seasonal allergy care.',
+    price: '₹32',
+    image: '/images/cat-otc.jpg',
+  },
+  {
+    id: 'prod-vitamin-c',
+    name: 'Vitamin C Tablets',
+    category: 'Vitamins',
+    filterGroup: 'Vitamins & Wellness',
+    description: 'Daily vitamin C supplement tablets in a sealed pharmacy pack.',
+    price: '₹120',
+    image: '/images/cat-vitamins.jpg',
+  },
+  {
+    id: 'prod-multivitamin',
+    name: 'Multivitamin Tablets',
+    category: 'Wellness',
+    filterGroup: 'Vitamins & Wellness',
+    description: 'Everyday multivitamin and mineral supplement for general nutritional support.',
+    price: '₹180',
+    image: '/images/cat-vitamins.jpg',
+  },
+  {
+    id: 'prod-thermometer',
+    name: 'Digital Thermometer',
+    category: 'Medical Devices',
+    filterGroup: 'Medical Devices',
+    description: 'Compact digital thermometer with clear LCD readout for home temperature checks.',
+    price: '₹199',
+    image: '/images/cat-devices.jpg',
+  },
+  {
+    id: 'prod-antiseptic',
+    name: 'Antiseptic Liquid',
+    category: 'First Aid',
+    filterGroup: 'First Aid',
+    description: 'Multi-purpose antiseptic solution for basic first aid and surface hygiene.',
+    price: '₹95',
+    image: '/images/cat-first-aid.jpg',
+  },
+  {
+    id: 'prod-sanitizer',
+    name: 'Hand Sanitizer 100 ml',
+    category: 'Personal Care',
+    filterGroup: 'Personal & Baby Care',
+    description: 'Pocket-friendly 100 ml hand sanitizer bottle for convenient daily hygiene.',
+    price: '₹55',
+    image: '/images/cat-personal-care.jpg',
+  },
+  {
+    id: 'prod-bandages',
+    name: 'Adhesive Bandages',
+    category: 'First Aid',
+    filterGroup: 'First Aid',
+    description: 'Assorted sterile adhesive bandage strips for minor cuts and scrapes.',
+    price: '₹40',
+    image: '/images/cat-first-aid.jpg',
+  },
+  {
+    id: 'prod-ors',
+    name: 'ORS Sachets',
+    category: 'Hydration',
+    filterGroup: 'Vitamins & Wellness',
+    description: 'Oral rehydration salt sachets for everyday electrolyte and fluid replenishment.',
+    price: '₹22',
+    image: '/images/cat-wellness.jpg',
+  },
+  {
+    id: 'prod-baby-lotion',
+    name: 'Baby Lotion',
+    category: 'Baby Care',
+    filterGroup: 'Personal & Baby Care',
+    description: 'Mild, gentle moisturising lotion formulated for delicate baby skin.',
+    price: '₹145',
+    image: '/images/cat-baby-care.jpg',
+  },
+  {
+    id: 'prod-bp-monitor',
+    name: 'Blood Pressure Monitor',
+    category: 'Medical Devices',
+    filterGroup: 'Medical Devices',
+    description: 'Automatic upper-arm digital blood pressure monitor for home health tracking.',
+    price: '₹1,499',
+    image: '/images/cat-devices.jpg',
+  },
+  {
+    id: 'prod-face-wash',
+    name: 'Face Wash',
+    category: 'Personal Care',
+    filterGroup: 'Personal & Baby Care',
+    description: 'Gentle daily facial cleanser suitable for everyday personal skincare routines.',
+    price: '₹175',
+    image: '/images/cat-personal-care.jpg',
   },
 ];
 
 export const SERVICES = [
   {
     id: 'availability',
-    title: 'Medicine Availability Assistance',
-    description: 'Help customers enquire about medicine availability.',
+    title: 'Medicine Availability Enquiries',
+    description:
+      'Check whether specific medicines or healthcare items are currently in stock before visiting.',
     iconName: 'SearchCheck',
   },
   {
-    id: 'prescription-support',
-    title: 'Prescription Support',
+    id: 'prescription-assistance',
+    title: 'Prescription Assistance',
     description:
-      'Assist customers with prescription-related enquiries and medicine fulfilment, subject to applicable requirements.',
+      'Support with prescription-related enquiries and dispensing, strictly subject to a valid prescription.',
     iconName: 'FileCheck2',
   },
   {
-    id: 'product-guidance',
-    title: 'Healthcare Product Guidance',
-    description: 'Help customers explore available healthcare essentials.',
+    id: 'healthcare-essentials',
+    title: 'Healthcare Essentials',
+    description:
+      'Browse a curated range of first aid supplies, hydration products, and home monitoring devices.',
     iconName: 'Compass',
   },
   {
-    id: 'ordering-assistance',
-    title: 'Medicine Ordering Assistance',
-    description: 'Provide a convenient way to submit medicine enquiries.',
-    iconName: 'ClipboardList',
+    id: 'personal-care',
+    title: 'Personal Care Products',
+    description:
+      'Access everyday skincare, hand hygiene, and gentle baby care essentials in one place.',
+    iconName: 'Sparkles',
   },
   {
-    id: 'personal-care',
-    title: 'Personal Care Essentials',
-    description: 'Access a range of everyday personal care products.',
-    iconName: 'Sparkles',
+    id: 'order-enquiries',
+    title: 'Medicine Order Enquiries',
+    description:
+      'Submit medicine and healthcare product enquiries conveniently via our form or WhatsApp.',
+    iconName: 'ClipboardList',
   },
   {
     id: 'customer-support',
     title: 'Customer Support',
-    description: 'Provide assistance with product-related questions and general enquiries.',
+    description:
+      'Friendly, straightforward assistance for product availability, pricing, and store hours.',
     iconName: 'Headphones',
   },
 ];
@@ -181,25 +302,21 @@ export const WHY_CHOOSE_US = [
     id: 'quality-conscious',
     title: 'Quality-Conscious Approach',
     description: 'Focused on reliable sourcing and proper pharmaceutical storage practices.',
-    iconName: 'Award',
   },
   {
     id: 'convenient-enquiry',
     title: 'Convenient Enquiry Process',
     description: 'Simple phone, WhatsApp, and online enquiry channels to check availability.',
-    iconName: 'MessageSquareCheck',
   },
   {
     id: 'professional-assistance',
     title: 'Professional Assistance',
     description: 'Attentive, courteous pharmacy staff ready to assist with your questions.',
-    iconName: 'Stethoscope',
   },
   {
     id: 'wide-selection',
     title: 'Wide Product Selection',
     description: 'Structured range covering medicines, personal care, and home healthcare.',
-    iconName: 'LayoutGrid',
   },
 ];
 
@@ -207,84 +324,84 @@ export const ORDER_STEPS = [
   {
     step: '01',
     title: 'Browse or Enquire',
-    description: 'Explore available products or contact the pharmacy.',
+    description: 'Explore available products or contact GreenLeaf Pharmacy.',
   },
   {
     step: '02',
     title: 'Share Your Requirements',
     description:
-      'Submit your medicine requirements and prescription where applicable through an appropriate secure channel.',
+      'Submit your medicine requirements and prescription where applicable through an appropriate channel.',
   },
   {
     step: '03',
     title: 'Confirmation & Assistance',
     description:
-      'The pharmacy team confirms availability, pricing, and fulfilment arrangements.',
+      'Our pharmacy team confirms availability, pricing, and pickup or fulfilment arrangements.',
   },
 ];
 
 export const PLACEHOLDER_TESTIMONIALS = [
   {
     id: 'demo-1',
-    label: 'Placeholder Demo Feedback',
+    label: 'Demo Feedback',
     quote:
-      '"Sample placeholder text: Customers appreciate clear communication when checking medicine availability and straightforward guidance at the counter."',
-    author: '[Customer Name Placeholder]',
-    context: 'Local Neighbourhood Resident (Demo)',
+      '"Quick and polite response whenever I call to check if a medicine is in stock before heading over to Vastrapur."',
+    author: 'Rohan M.',
+    context: 'Vastrapur Resident — Illustrative Demo',
   },
   {
     id: 'demo-2',
-    label: 'Placeholder Demo Feedback',
+    label: 'Demo Feedback',
     quote:
-      '"Sample placeholder text: Well-organized shelves and a helpful team make it easy to find everyday healthcare and personal care essentials."',
-    author: '[Customer Name Placeholder]',
-    context: 'Regular Pharmacy Visitor (Demo)',
+      '"Clean, well-organised shelves and easy to find everyday personal care, baby essentials, and first aid items."',
+    author: 'Priya S.',
+    context: 'Neighbourhood Customer — Illustrative Demo',
   },
   {
     id: 'demo-3',
-    label: 'Placeholder Demo Feedback',
+    label: 'Demo Feedback',
     quote:
-      '"Sample placeholder text: Submitting an availability enquiry ahead of visiting saves time and ensures a smooth pickup experience."',
-    author: '[Customer Name Placeholder]',
-    context: 'Family Caregiver (Demo)',
+      '"Using the WhatsApp enquiry option saves me time when picking up vitamins and home health supplies for my parents."',
+    author: 'Anil K.',
+    context: 'Ahmedabad Resident — Illustrative Demo',
   },
 ];
 
 export const FAQS = [
   {
     id: 'faq-1',
-    question: 'How can I enquire about medicine availability?',
+    question: 'How can I check medicine availability?',
     answer:
-      'You can submit an enquiry using the contact form on this page, message us via WhatsApp, or call us directly at [CONTACT NUMBER]. Our team will check stock availability and respond with confirmation.',
+      'You can check medicine availability by submitting an enquiry through our online contact form, messaging us on WhatsApp, or calling GreenLeaf Pharmacy directly at +91 98765 43210.',
   },
   {
     id: 'faq-2',
-    question: 'Do I need a prescription for certain medicines?',
+    question: 'Can I submit a prescription?',
     answer:
-      'Yes. Prescription medicines require a valid prescription from a qualified medical practitioner and are dispensed strictly subject to applicable legal and regulatory requirements.',
+      'Yes, you can enquire about prescription medicines by sharing your requirements with our pharmacy team. Please note that prescription medicines are dispensed strictly against a valid prescription from a qualified medical practitioner, subject to applicable legal requirements.',
   },
   {
     id: 'faq-3',
-    question: 'Can I enquire about healthcare products?',
+    question: 'Do you stock wellness products?',
     answer:
-      'Yes. You can enquire about over-the-counter items, vitamins and supplements, personal care, baby care, first aid supplies, and home healthcare devices through our enquiry form or by phone.',
+      'Yes, we stock a range of wellness and everyday healthcare products including vitamins, multivitamins, oral rehydration sachets, personal care, baby care, first aid supplies, and home monitoring devices.',
   },
   {
     id: 'faq-4',
-    question: 'How can I contact the pharmacy?',
+    question: 'What are your opening hours?',
     answer:
-      'You can reach us by phone at [CONTACT NUMBER], by email at [EMAIL ADDRESS], via WhatsApp, or by visiting us in person at [PHARMACY ADDRESS].',
+      'GreenLeaf Pharmacy is open Monday to Saturday from 9:00 AM to 10:00 PM, and on Sunday from 9:00 AM to 2:00 PM.',
   },
   {
     id: 'faq-5',
-    question: "What are the pharmacy's operating hours?",
+    question: 'Can I enquire through WhatsApp?',
     answer:
-      'Our operating hours are [BUSINESS HOURS]. Please contact us directly if you need to confirm holiday or weekend timings.',
+      'Yes, you can click the WhatsApp Enquiry button in the Contact section to message us at +91 98765 43210 regarding product availability and general store enquiries.',
   },
   {
     id: 'faq-6',
-    question: 'Do you offer medicine delivery?',
+    question: 'Do you offer home delivery?',
     answer:
-      '[Placeholder Policy: Local delivery or pickup options may be available depending on your location and applicable prescription verification requirements. Please contact the pharmacy to confirm fulfilment arrangements.]',
+      'Customers are welcome to enquire with our team regarding current product availability and possible local delivery or pickup arrangements, which are confirmed based on location and applicable prescription verification requirements.',
   },
 ];

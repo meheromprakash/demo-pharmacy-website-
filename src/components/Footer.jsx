@@ -21,8 +21,7 @@ export default function Footer() {
               </div>
             </a>
             <p className="text-[14px] text-[#DDF3E5]/85 leading-relaxed">
-              Providing accessible medicines, trusted healthcare essentials, and dependable pharmacy
-              enquiry assistance.
+              {SITE_CONFIG.shortDescription}
             </p>
             <div className="flex items-center gap-2.5 pt-1">
               <a
@@ -74,13 +73,13 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#categories" className="hover:text-white transition-colors">
-                  Medicines
+                <a href="#catalogue" className="hover:text-white transition-colors">
+                  Products
                 </a>
               </li>
               <li>
                 <a href="#categories" className="hover:text-white transition-colors">
-                  Healthcare Products
+                  Categories
                 </a>
               </li>
               <li>
@@ -148,14 +147,19 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Footer & Pharmaceutical Disclaimer */}
-        <div className="mt-12 pt-8 border-t border-white/15 space-y-3">
+        {/* Bottom Footer & Pharmaceutical / Demo Disclaimers */}
+        <div className="mt-12 pt-8 border-t border-white/15 space-y-2.5">
           <p className="text-[12px] text-[#DDF3E5]/85 leading-relaxed">
             <strong className="font-semibold text-white">Pharmaceutical Disclaimer:</strong>{' '}
             Medicines should be used only as directed by a qualified healthcare professional.
             Prescription medicines are dispensed subject to applicable legal requirements.
           </p>
-          <p className="text-[12px] text-[#DDF3E5]/75">
+          <p className="text-[12px] text-[#DDF3E5]/80 leading-relaxed">
+            GreenLeaf Pharmacy is a fictional demonstration business created for website presentation
+            purposes. All business details, product listings, prices, and testimonials are
+            illustrative.
+          </p>
+          <p className="text-[12px] text-[#DDF3E5]/75 pt-1">
             &copy; {SITE_CONFIG.year} {SITE_CONFIG.pharmacyName}. All Rights Reserved.
           </p>
         </div>

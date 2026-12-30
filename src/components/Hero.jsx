@@ -17,14 +17,14 @@ export default function Hero() {
             </h1>
 
             <p className="text-[15px] sm:text-[17px] text-[#64756B] leading-[1.65] max-w-xl">
-              Discover quality medicines, trusted healthcare products, and personalised pharmacy
-              assistance. We are committed to making everyday healthcare more accessible and
-              convenient.
+              From everyday medicines to essential healthcare products, GreenLeaf Pharmacy makes
+              your healthcare journey simpler with dependable service and a carefully curated
+              product range.
             </p>
 
             <div className="flex flex-wrap items-center gap-5 pt-2">
               <a
-                href="#categories"
+                href="#catalogue"
                 className="inline-flex items-center justify-center gap-2 bg-[#176B45] hover:bg-[#125637] text-white text-[15px] font-semibold px-6 py-3.5 rounded-[10px] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#176B45] focus-visible:ring-offset-2"
               >
                 <span>Explore Products</span>
@@ -34,17 +34,17 @@ export default function Hero() {
                 href="#contact"
                 className="inline-flex items-center gap-1.5 text-[15px] font-medium text-[#183329] hover:text-[#176B45] transition-colors py-2 border-b border-transparent hover:border-[#176B45]"
               >
-                <span>Contact Us</span>
+                <span>Contact Our Pharmacy</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </a>
             </div>
 
             <div className="pt-6 border-t border-[#E2EAE3] flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] font-medium text-[#64756B]">
-              <span>Quality Products</span>
+              <span>Quality-Focused Selection</span>
               <span className="text-[#E2EAE3]" aria-hidden="true">&bull;</span>
-              <span>Reliable Assistance</span>
+              <span>Convenient Enquiries</span>
               <span className="text-[#E2EAE3]" aria-hidden="true">&bull;</span>
-              <span>Customer First</span>
+              <span>Customer-First Service</span>
             </div>
           </div>
 
@@ -53,7 +53,7 @@ export default function Hero() {
             <div className="rounded-[10px] overflow-hidden border border-[#E2EAE3] bg-[#F5F9F5] aspect-[4/3]">
               <img
                 src="/images/hero-pharmacist.jpg"
-                alt="Pharmacist in white coat assisting a customer at a clean modern pharmacy counter"
+                alt="Pharmacist at GreenLeaf Pharmacy assisting a customer at a clean modern counter"
                 className="w-full h-full object-cover object-center"
                 loading="eager"
               />
